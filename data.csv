@@ -1,0 +1,14 @@
+,name,age,city,category,sales,a,b
+0,John,25,Delhi,A,200,5,10
+1,Riya,22,Mumbai,B,120,2,3
+2,Aman,30,Pune,A,250,7,8
+3,Neha,27,Kolkata,C,300,4,6
+4,Arjun,35,Jaipur,B,200,1,9
+5,Jay,34,Bangalore,A,100,3,7
+6,null,0,null,null,0,0,0
+7,John,25,Delhi,null,0,0,10
+8,Riya,22,Mumbai,B,120,2,3
+9,null,0,null,A,0,7,0
+10,null,0,Kolkata,null,300,0,6
+11,Arjun,35,null,B,0,1,9
+12,Jay,0,Bangalore,A,100,3,0
